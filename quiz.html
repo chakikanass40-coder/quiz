@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersecurity Quiz</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Cybersecurity Quiz</h1>
+
+    <!-- Voortgangsbalk -->
+    <div id="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+
+    <!-- Score display -->
+    <div id="score-display">Score: 0 | Highscore: 0</div>
+
+    <!-- Vraagtekst -->
+    <div id="question">Vraag komt hier...</div>
+
+    <!-- Antwoorden -->
+    <div id="answer-buttons" class="answer-buttons"></div>
+
+    <!-- Timerbalk -->
+    <div id="timer-container">
+      <div id="timer-bar"></div>
+    </div>
+
+    <!-- Feedback -->
+    <div id="feedback"></div>
+
+    <!-- Buttons -->
+    <button id="next-btn">Volgende</button>
+    <button id="restart-btn" style="display:none;">Opnieuw spelen</button>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

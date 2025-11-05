@@ -1,0 +1,120 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0a0f24, #1b2a4e);
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Quiz container */
+.quiz-container {
+  background-color: #1e2945;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+/* Vraagtekst */
+#question {
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+}
+
+/* Antwoordknoppen */
+.answer-btn {
+  display: block;
+  background-color: #2f3c66;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 10px 0;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.answer-btn:hover {
+  background-color: #3e52a0;
+}
+
+.correct {
+  background-color: #28a745 !important;
+}
+
+.wrong {
+  background-color: #dc3545 !important;
+}
+
+/* Buttons */
+#next-btn, #restart-btn {
+  margin-top: 20px;
+  background-color: #3e52a0;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+#next-btn:hover, #restart-btn:hover {
+  background-color: #5c7aea;
+}
+
+/* Score display */
+#score-display {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Voortgangsbalk */
+#progress-container {
+  width: 100%;
+  background-color: #2f3c66;
+  border-radius: 10px;
+  margin: 10px 0;
+  height: 15px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #5c7aea;
+  transition: width 0.3s ease;
+}
+
+/* Timerbalk */
+#timer-container {
+  width: 100%;
+  background-color: #444c78;
+  border-radius: 10px;
+  margin: 15px 0;
+  height: 15px;
+  overflow: hidden;
+}
+
+#timer-bar {
+  height: 100%;
+  width: 100%;
+  background-color: #28a745;
+  transition: width 1s linear;
+}
+
+/* Feedback */
+#feedback {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  min-height: 24px;
+  color: #f8f9fa;
+}
